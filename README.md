@@ -143,6 +143,7 @@ From [tested.json](tested.json):
 | Version | Device | MPC OS | Date |
 |---|---|---|---|
 | 0.3.0 | MPC Key 61 | 3.10.1.12 | 2026-12-06 |
+| 0.3.1 | MPC Key 61 | 3.10.1.12 | 2026-12-06 |
 
 ## Build from source
 
