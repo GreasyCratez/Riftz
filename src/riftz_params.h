@@ -64,13 +64,13 @@ constexpr Program kPrograms[kNumPrograms] = {
     { "Backwards Clock", 4, { { kSize, 0.5f }, { kHalo, 0.2f }, { kDestroy, 0.55f }, { kNutrients, 0.4f } } },
     { "Spray Cloud", 6, { { kSize, 0.7f }, { kHalo, 0.9f }, { kDestroy, 0.1f }, { kNutrients, 0.5f }, { kSpread, 0.8f }, { kMix, 0.55f } } },
     { "Stutter Stone", 5, { { kSize, 0.25f }, { kHalo, 0.15f }, { kDestroy, 0.88f }, { kNutrients, 0.2f }, { kMix, 0.6f } } },
-    { "Bottomless", 5, { { kSize, 0.8f }, { kHalo, 0.5f }, { kNutrients, 0.85f }, { kTone, 0.35f }, { kMix, 0.6f } } },
-    { "Hot Valve", 4, { { kHalo, 0.3f }, { kDestroy, 0.15f }, { kTubeX, 0.75f }, { kTubeY, 0.55f } } },
-    { "Even Glow", 5, { { kSize, 0.4f }, { kNutrients, 0.4f }, { kTubeX, 0.5f }, { kTubeY, 1.0f }, { kMix, 0.45f } } },
+    { "Bottomless", 6, { { kSize, 0.8f }, { kHalo, 0.5f }, { kNutrients, 0.85f }, { kTone, 0.35f }, { kMix, 0.6f }, { kLevel, 0.6f } } },
+    { "Hot Valve", 5, { { kHalo, 0.3f }, { kDestroy, 0.15f }, { kTubeX, 0.75f }, { kTubeY, 0.55f }, { kLevel, 0.56f } } },
+    { "Even Glow", 6, { { kSize, 0.4f }, { kNutrients, 0.4f }, { kTubeX, 0.5f }, { kTubeY, 1.0f }, { kMix, 0.45f }, { kLevel, 0.45f } } },
     { "Dust Devil", 5, { { kSize, 0.15f }, { kHalo, 0.7f }, { kDestroy, 0.3f }, { kNutrients, 0.3f }, { kSpread, 0.9f } } },
     { "Bent: Worm Hole", 5, { { kBend, 1 }, { kBWorm, 0.6f }, { kBMirror, 0.3f }, { kHalo, 0.6f }, { kNutrients, 0.4f } } },
     { "Bent: Clock Rot", 5, { { kBend, 1 }, { kBXtal, 0.55f }, { kBFinger, 0.4f }, { kBSplice, 0.35f }, { kDestroy, 0.2f } } },
-    { "Bent: Starved Rail", 5, { { kBend, 1 }, { kBRail, 2 }, { kBRun, 0.3f }, { kNutrients, 0.6f }, { kTubeX, 0.5f } } },
+    { "Bent: Starved Rail", 6, { { kBend, 1 }, { kBRail, 2 }, { kBRun, 0.3f }, { kNutrients, 0.6f }, { kTubeX, 0.5f }, { kLevel, 0.56f } } },
     { "Bent: Crossed Wires", 6, { { kBend, 1 }, { kBPatch, 2 }, { kNutrients, 0.65f }, { kSpread, 0.9f }, { kHalo, 0.5f }, { kSize, 0.45f } } },
 };
 

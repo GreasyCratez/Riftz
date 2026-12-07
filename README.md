@@ -168,6 +168,7 @@ MIT, Copyright (c) 2026 GreasyCratez ([LICENSE](LICENSE)).
 
 ## Changes
 
+* **0.3.1** (2026-12-06): level-matched against bypass (trims only: LEVEL set in Bottomless, Hot Valve, Even Glow, Bent: Starved Rail); not installed.
 * **0.3.0** (2026-12-06): first public release. The BENT page is redrawn as the mod bay, and a new Patch parameter
   (appended last) re-patches the signal path while Bend is on. Bend Off is bit-identical to the stock effect.
 * **0.2.2** (2026-12-06): the freak lab hardware skin.
