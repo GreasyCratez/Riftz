@@ -1,0 +1,28 @@
+{
+  "name": "Riftz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.3.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Rift",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "RIFTZ",
+  "knobs": [
+    { "parameter": 2, "label": "Halo" },
+    { "parameter": 3, "label": "Destroy" },
+    { "parameter": 8, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 1, "label": "Size" },
+    { "parameter": 4, "label": "Nutrient" },
+    { "parameter": 5, "label": "Tube X" }
+  ],
+  "file32": "VST/riftz-arm32.so",
+  "file64": "VST/riftz-arm64.so",
+  "description": "Time-hole effect: a 2 second capture read back by eight grains (Size, Halo spray, Destroy from forward through slowed and reversed to a frozen stutter), Nutrients regeneration, a two-axis tube saturator, a Freeze button and a circuit-bent BENT page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
