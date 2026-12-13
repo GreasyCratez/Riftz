@@ -4,7 +4,7 @@
   "kind": "effect",
   "style": "granular",
   "family": "Grain",
-  "tags": ["granular", "freeze", "reverse", "feedback", "pedal-style"],
+  "tags": ["freeze", "reverse", "feedback", "pedal-style"],
   "clap": ["audio-effect", "granular", "delay", "stereo"],
   "vst3": "Fx|Delay"
 }

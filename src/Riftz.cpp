@@ -13,6 +13,7 @@
 // block. Effects get no MIDI on the MPC, so there is no MIDI code.
 
 #include "mpc_plugin.h"
+#include "gc_preset_report.h"   // the MPC's knobs follow a preset pick
 #include "riftz_engine.h"
 #include "riftz_params.h"
 
@@ -67,7 +68,7 @@ public:
         info.name = "Riftz";
         info.vendor = "GreasyCratez";
         info.uniqueId = MPC_FOURCC('R', 'i', 'f', 't');
-        info.version = 200;            // 0.2.0
+        info.version = 3020;
         info.isInstrument = false;
         info.numInputs = 2;
         info.numOutputs = 2;
@@ -152,4 +153,4 @@ private:
     double preparedSr_ = 48000.0;
 };
 
-MPC_PLUGIN_ENTRY(Riftz)
+GC_PLUGIN_ENTRY(Riftz)
