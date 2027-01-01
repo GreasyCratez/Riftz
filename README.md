@@ -176,6 +176,7 @@ MIT, Copyright (c) 2026 GreasyCratez ([LICENSE](LICENSE)).
 
 ## Changes
 
+* **0.4.1** (2026-12-31): the PEDAL page lies on a butcher-block desk with wood showing round the pedal and the deck. Skin only.
 * **0.4.0** (2026-12-14): the PEDAL page is redrawn as a 3D pedal (cream enamel box, tall knobs, a 2-way TUBE toggle, two lamps and footswitches) with a control deck beside it. Skin only: the sound, the parameters, the Q-Links and the BENT page are unchanged.
 * **0.3.2** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.3.1** (2026-12-06): Level-matched: switching it on no longer jumps in volume against the dry signal (LEVEL set in Bottomless, Hot Valve, Even Glow, Bent: Starved Rail).
